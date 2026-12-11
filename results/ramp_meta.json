@@ -1,0 +1,16 @@
+{
+  "slo": {
+    "ttft_p95_ms": 800.0,
+    "availability": 0.99
+  },
+  "first_step_below_slo_rps": 16,
+  "max_goodput_rps": 16.83,
+  "meta": {
+    "scenario": "ramp",
+    "seed": 25,
+    "policy_sha256": "6fc7a5e17de98323ef2ad0d2c137219411b7eaab1e4bb05d08d5e208dc6b7c6b",
+    "python": "3.11.9",
+    "machine": "AMD64",
+    "finished_at": "2026-12-11T16:27:09+0700"
+  }
+}
